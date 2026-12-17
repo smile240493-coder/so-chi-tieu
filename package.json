@@ -1,0 +1,17 @@
+{
+  "name": "so-chi-tieu-gia-dinh",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "them-android": "cap add android",
+    "dong-bo": "cap sync android",
+    "mo": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
